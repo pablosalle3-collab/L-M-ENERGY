@@ -12,15 +12,15 @@ import {
 // 1. REGISTRO FIJO DE ASSETS OFICIALES (URLS DIRECTAS PERMANENTES)
 // ============================================================================
 const DEFAULT_ASSETS = {
-  heroEditorial: 'https://i.ibb.co/ymmmJBwB/image.png',
-  focusUnidad: 'https://i.ibb.co/v6082rK1/image.png',
-  focusPack6: 'https://i.ibb.co/fV8LW5sn/image.png',
-  focusPack12: 'https://i.ibb.co/m5mFYbMy/image.png',
-  clubLum: 'https://i.ibb.co/4R7bNPRt/image.png',
-  lumDeNuit: 'https://i.ibb.co/KzQZysM9/image.png',
-  logoDarkGreen: 'https://i.ibb.co/4Z40cDGS/image.png',
-  logoBrandGreen: 'https://i.ibb.co/4Z7S62xP/image.png',
-  logoWhite: 'https://i.ibb.co/RkMRYcrk/Logo-LUM-ENERGY-Blanco-Sin-Fondo.png',
+  heroEditorial: 'https://i.ibb.co/bRD4YhBR/image.png',
+  focusUnidad: 'https://i.ibb.co/GfRjW8sn/image.png',
+  focusPack6: 'https://i.ibb.co/RGLH16Gj/image.png',
+  focusPack12: 'https://i.ibb.co/q3SfHyYq/image.png',
+  clubLum: 'https://i.ibb.co/zdBWm6m/image.png',
+  lumDeNuit: 'https://i.ibb.co/bgQcNMb0/image.png',
+  logoDarkGreen: 'https://i.ibb.co/jkjnCs0P/image.png',
+  logoBrandGreen: 'https://i.ibb.co/7xckFt1R/image.png',
+  logoWhite: 'https://i.ibb.co/Ld5mFt2s/Logo-LUM-ENERGY-Blanco-Sin-Fondo.png',
 };
 
 // ============================================================================
